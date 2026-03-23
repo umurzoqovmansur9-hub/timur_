@@ -1,0 +1,9 @@
+.title {
+  color: seagreen;
+  background-color: aquamarine;
+  text-align: center;
+  font-size: 50px;
+  font-weight: 600;
+  border: 10px solid blueviolet;
+  border-radius: 20px;
+}
